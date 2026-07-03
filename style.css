@@ -329,3 +329,97 @@ footer a { color: var(--accent); text-decoration: none; }
     .stats-inner, .ach-grid { grid-template-columns: 1fr 1fr; }
     .hero-name { font-size: clamp(3rem, 14vw, 4rem); }
 }
+
+/* ── CASES ── */
+.cases-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin-top: 3rem;
+}
+.case-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--accent);
+    padding: 2rem;
+    transition: box-shadow .28s;
+}
+.case-card:hover { box-shadow: 0 0 40px var(--glow); }
+.case-full { grid-column: 1 / -1; }
+.case-full-inner {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+.case-meta {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: 1rem;
+}
+.case-type {
+    font-family: var(--fm);
+    font-size: .62rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    padding: .2rem .65rem;
+    border: 1px solid rgba(168,85,247,.35);
+    background: var(--glow-sm);
+}
+.case-time {
+    font-family: var(--fm);
+    font-size: .62rem;
+    color: var(--muted);
+    letter-spacing: .04em;
+}
+.case-title {
+    font-family: var(--fh);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: .65rem;
+    color: var(--text);
+}
+.case-desc {
+    font-size: .88rem;
+    color: var(--muted);
+    font-weight: 300;
+    line-height: 1.75;
+    margin-bottom: 1rem;
+}
+.case-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    margin-bottom: 1.25rem;
+}
+.case-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    font-family: var(--fm);
+    font-size: .7rem;
+    color: var(--accent);
+    text-decoration: none;
+    letter-spacing: .04em;
+    transition: opacity .2s;
+}
+.case-link:hover { opacity: .65; }
+.case-note {
+    font-family: var(--fm);
+    font-size: .68rem;
+    color: var(--muted);
+    margin-top: 1rem;
+    letter-spacing: .02em;
+}
+.case-video {
+    width: 100%;
+    border: 1px solid var(--border);
+    display: block;
+    background: var(--bg);
+}
+@media (max-width: 900px) {
+    .cases-grid { grid-template-columns: 1fr; }
+    .case-full-inner { grid-template-columns: 1fr; }
+}
